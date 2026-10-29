@@ -172,6 +172,7 @@ INFESTATION,bug,엉겨붙기,Infestation,まとわりつく,game
 IRON_HEAD,steel,아이언헤드,Iron Head,アイアンヘッド,game
 IRON_TAIL,steel,아이언테일,Iron Tail,アイアンテール,game
 KARATE_CHOP,fighting,태권당수,Karate Chop,からてチョップ,game
+KOWTOW_CLEAVE,dark,도각참,Kowtow Cleave,ドゲザン,pokeapi
 LAST_RESORT,normal,비장의무기,Last Resort,とっておき,game
 LEAF_BLADE,grass,리프블레이드,Leaf Blade,リーフブレード,game
 LEAF_STORM,grass,리프스톰,Leaf Storm,リーフストーム,game
@@ -213,6 +214,7 @@ OBLIVION_WING,flying,데스윙,Oblivion Wing,デスウイング,game
 OBSTRUCT,dark,블로킹,Obstruct,ブロッキング,game
 OCTAZOOKA,water,대포무노포,Octazooka,オクタンほう,game
 OMINOUS_WIND,ghost,괴상한바람,Ominous Wind,あやしいかぜ,game
+OMINOUS_WIND_PLUS,ghost,괴상한바람+,Ominous Wind+,あやしいかぜ+,game
 ORIGIN_PULSE,water,근원의파동,Origin Pulse,こんげんのはどう,game
 OUTRAGE,dragon,역린,Outrage,げきりん,game
 OUTRAGE_PLUS,dragon,역린+,Outrage+,げきりん+,game
