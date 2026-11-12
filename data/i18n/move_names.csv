@@ -200,6 +200,7 @@ MIRROR_COAT,psychic,미러코트,Mirror Coat,ミラーコート,game
 MIRROR_SHOT,steel,미러샷,Mirror Shot,ミラーショット,game
 MIST_BALL,psychic,미스트볼,Mist Ball,ミストボール,game
 MOONBLAST,fairy,문포스,Moonblast,ムーンフォース,game
+MOONBLAST_PLUS,fairy,문포스+,Moonblast+,ムーンフォース+,game
 MOONGEIST_BEAM,ghost,섀도레이,Moongeist Beam,シャドーレイ,game
 MUD_BOMB,ground,진흙폭탄,Mud Bomb,どろばくだん,game
 MUD_SHOT,ground,머드샷,Mud Shot,マッドショット,game
@@ -289,6 +290,7 @@ SLUDGE_WAVE,poison,오물웨이브,Sludge Wave,ヘドロウェーブ,game
 SMACK_DOWN,rock,떨어뜨리기,Smack Down,うちおとす,game
 SNARL,dark,바크아웃,Snarl,バークアウト,game
 SNIPE_SHOT,water,노려맞히기,Snipe Shot,ねらいうち,pokeapi
+SOAK,water,물붓기,Soak,みずびたし,pokeapi
 SOLAR_BEAM,grass,솔라빔,Solar Beam,ソーラービーム,game
 SPACIAL_REND,dragon,공간절단,Spacial Rend,あくうせつだん,game
 SPARK,electric,스파크,Spark,スパーク,game
