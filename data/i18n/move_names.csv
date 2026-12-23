@@ -13,6 +13,7 @@ ANCIENT_POWER,rock,원시의힘,Ancient Power,げんしのちから,game
 AQUA_JET,water,아쿠아제트,Aqua Jet,アクアジェット,game
 AQUA_STEP,water,아쿠아스텝,Aqua Step,アクアステップ,game
 AQUA_TAIL,water,아쿠아테일,Aqua Tail,アクアテール,game
+ARMOR_CANNON,fire,아머캐논,Armor Cannon,アーマーキャノン,pokeapi
 ASTONISH,ghost,놀래키기,Astonish,おどろかす,game
 AURA_SPHERE,fighting,파동탄,Aura Sphere,はどうだん,game
 AURA_WHEEL_DARK,dark,오라휠,Aura Wheel,オーラぐるま,game
@@ -23,6 +24,7 @@ BEAK_BLAST,flying,부리캐논,Beak Blast,くちばしキャノン,pokeapi
 BEHEMOTH_BASH,steel,거수탄,Behemoth Bash,きょじゅうだん,game
 BEHEMOTH_BLADE,steel,거수참,Behemoth Blade,きょじゅうざん,game
 BITE,dark,물기,Bite,かみつく,game
+BITTER_BLADE,fire,원념의칼,Bitter Blade,むねんのつるぎ,pokeapi
 BLAST_BURN,fire,블라스트번,Blast Burn,ブラストバーン,game
 BLAZE_KICK,fire,블레이즈킥,Blaze Kick,ブレイズキック,game
 BLEAKWIND_STORM,flying,찬바람폭풍,Bleakwind Storm,こがらしあらし,game
@@ -65,6 +67,7 @@ DAZZLING_GLEAM,fairy,매지컬샤인,Dazzling Gleam,マジカルシャイン,gam
 DIG,ground,구멍파기,Dig,あなをほる,game
 DISARMING_VOICE,fairy,차밍보이스,Disarming Voice,チャームボイス,game
 DISCHARGE,electric,방전,Discharge,ほうでん,game
+DISCHARGE_PLUS,electric,방전+,Discharge+,ほうでん+,game
 DIVE,water,다이빙,Dive,ダイビング,pokeapi
 DOOM_DESIRE,steel,파멸의소원,Doom Desire,はめつのねがい,game
 DOUBLE_IRON_BASH,steel,더블펀처,Double Iron Bash,ダブルパンツァー,game
@@ -162,6 +165,7 @@ HYDRO_PUMP_BLASTOISE,water,하이드로펌프,Hydro Pump Blastoise,ハイドロ�
 HYPER_BEAM,normal,파괴광선,Hyper Beam,はかいこうせん,game
 HYPER_FANG,normal,필살앞니,Hyper Fang,ひっさつまえば,game
 ICE_BEAM,ice,냉동빔,Ice Beam,れいとうビーム,game
+ICE_BEAM_PLUS,ice,냉동빔+,Ice Beam+,れいとうビーム+,game
 ICE_BURN,ice,콜드플레어,Ice Burn,コールドフレア,game
 ICE_FANG,ice,얼음엄니,Ice Fang,こおりのキバ,game
 ICE_PUNCH,ice,냉동펀치,Ice Punch,れいとうパンチ,game
@@ -207,6 +211,7 @@ MUD_BOMB,ground,진흙폭탄,Mud Bomb,どろばくだん,game
 MUD_SHOT,ground,머드샷,Mud Shot,マッドショット,game
 MUD_SLAP,ground,진흙뿌리기,Mud Slap,どろかけ,game
 MUDDY_WATER,water,탁류,Muddy Water,だくりゅう,game
+MULTI_ATTACK,normal,멀티어택,Multi-Attack,マルチアタック,pokeapi
 MYSTICAL_FIRE,fire,매지컬플레임,Mystical Fire,マジカルフレイム,game
 MYSTICAL_FIRE_PLUS,fire,매지컬플레임+,Mystical Fire+,マジカルフレイム+,game
 NATURES_MADNESS,fairy,자연의분노,Nature's Madness,しぜんのいかり,game
