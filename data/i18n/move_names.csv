@@ -13,18 +13,18 @@ ANCIENT_POWER,rock,원시의힘,Ancient Power,げんしのちから,game
 AQUA_JET,water,아쿠아제트,Aqua Jet,アクアジェット,game
 AQUA_STEP,water,아쿠아스텝,Aqua Step,アクアステップ,game
 AQUA_TAIL,water,아쿠아테일,Aqua Tail,アクアテール,game
-ARMOR_CANNON,fire,아머캐논,Armor Cannon,アーマーキャノン,pokeapi
+ARMOR_CANNON,fire,Armor Cannon,Armor Cannon,Armor Cannon,english
 ASTONISH,ghost,놀래키기,Astonish,おどろかす,game
 AURA_SPHERE,fighting,파동탄,Aura Sphere,はどうだん,game
 AURA_WHEEL_DARK,dark,오라휠,Aura Wheel,オーラぐるま,game
 AURA_WHEEL_ELECTRIC,electric,오라휠,Aura Wheel,オーラぐるま,game
 AURORA_BEAM,ice,오로라빔,Aurora Beam,オーロラビーム,game
 AVALANCHE,ice,눈사태,Avalanche,ゆきなだれ,game
-BEAK_BLAST,flying,부리캐논,Beak Blast,くちばしキャノン,pokeapi
+BEAK_BLAST,flying,Beak Blast,Beak Blast,Beak Blast,english
 BEHEMOTH_BASH,steel,거수탄,Behemoth Bash,きょじゅうだん,game
 BEHEMOTH_BLADE,steel,거수참,Behemoth Blade,きょじゅうざん,game
 BITE,dark,물기,Bite,かみつく,game
-BITTER_BLADE,fire,원념의칼,Bitter Blade,むねんのつるぎ,pokeapi
+BITTER_BLADE,fire,Bitter Blade,Bitter Blade,Bitter Blade,english
 BLAST_BURN,fire,블라스트번,Blast Burn,ブラストバーン,game
 BLAZE_KICK,fire,블레이즈킥,Blaze Kick,ブレイズキック,game
 BLEAKWIND_STORM,flying,찬바람폭풍,Bleakwind Storm,こがらしあらし,game
@@ -48,8 +48,8 @@ BULLET_PUNCH,steel,불릿펀치,Bullet Punch,バレットパンチ,game
 BULLET_SEED,grass,씨기관총,Bullet Seed,タネマシンガン,game
 CHARGE_BEAM,electric,차지빔,Charge Beam,チャージビーム,game
 CHARM,fairy,애교부리기,Charm,あまえる,game
-CHILLING_WATER,water,찬물끼얹기,Chilling Water,ひやみず,pokeapi
-CHILLING_WATER_PLUS,water,찬물끼얹기+,Chilling Water+,ひやみず+,pokeapi
+CHILLING_WATER,water,Chilling Water,Chilling Water,Chilling Water,english
+CHILLING_WATER_PLUS,water,Chilling Water++,Chilling Water+,Chilling Water++,english
 CLANGING_SCALES,dragon,스케일노이즈,Clanging Scales,スケイルノイズ,game
 CLOSE_COMBAT,fighting,인파이트,Close Combat,インファイト,game
 CONFUSION,psychic,염동력,Confusion,ねんりき,game
@@ -68,7 +68,7 @@ DIG,ground,구멍파기,Dig,あなをほる,game
 DISARMING_VOICE,fairy,차밍보이스,Disarming Voice,チャームボイス,game
 DISCHARGE,electric,방전,Discharge,ほうでん,game
 DISCHARGE_PLUS,electric,방전+,Discharge+,ほうでん+,game
-DIVE,water,다이빙,Dive,ダイビング,pokeapi
+DIVE,water,Dive,Dive,Dive,english
 DOOM_DESIRE,steel,파멸의소원,Doom Desire,はめつのねがい,game
 DOUBLE_IRON_BASH,steel,더블펀처,Double Iron Bash,ダブルパンツァー,game
 DOUBLE_KICK,fighting,두번차기,Double Kick,にどげり,game
@@ -84,7 +84,7 @@ DRAINING_KISS,fairy,드레인키스,Draining Kiss,ドレインキッス,game
 DRILL_PECK,flying,회전부리,Drill Peck,ドリルくちばし,game
 DRILL_PECK_PLUS,flying,회전부리+,Drill Peck+,ドリルくちばし+,game
 DRILL_RUN,ground,드릴라이너,Drill Run,ドリルライナー,game
-DRUM_BEATING,grass,드럼어택,Drum Beating,ドラムアタック,pokeapi
+DRUM_BEATING,grass,Drum Beating,Drum Beating,Drum Beating,english
 DYNAMAX_CANNON,dragon,다이맥스포,Dynamax Cannon,ダイマックスほう,game
 DYNAMIC_PUNCH,fighting,폭발펀치,Dynamic Punch,ばくれつパンチ,game
 DYNAMIC_PUNCH_PLUS,fighting,폭발펀치+,Dynamic Punch+,ばくれつパンチ+,game
@@ -120,14 +120,14 @@ FRUSTRATION,normal,화풀이,Frustration,やつあたり,game
 FURY_CUTTER,bug,연속자르기,Fury Cutter,れんぞくぎり,game
 FUSION_BOLT,electric,크로스썬더,Fusion Bolt,クロスサンダー,game
 FUSION_FLARE,fire,크로스플레임,Fusion Flare,クロスフレイム,game
-FUTURE_SIGHT,psychic,미래예지,Future Sight,みらいよち,pokeapi
-FUTURE_SIGHT_PLUS,psychic,미래예지+,Future Sight+,みらいよち+,pokeapi
+FUTURE_SIGHT,psychic,Future Sight,Future Sight,Future Sight,english
+FUTURE_SIGHT_PLUS,psychic,Future Sight++,Future Sight+,Future Sight++,english
 GEOMANCY,fairy,지오컨트롤,Geomancy,ジオコントロール,game
 GIGA_DRAIN,grass,기가드레인,Giga Drain,ギガドレイン,game
 GIGA_IMPACT,normal,기가임팩트,Giga Impact,ギガインパクト,game
-GIGATON_HAMMER,steel,거대해머,Gigaton Hammer,デカハンマー,pokeapi
+GIGATON_HAMMER,steel,Gigaton Hammer,Gigaton Hammer,Gigaton Hammer,english
 GLACIATE,ice,얼어붙은세계,Glaciate,こごえるせかい,game
-GLAIVE_RUSH,dragon,대검돌격,Glaive Rush,きょけんとつげき,pokeapi
+GLAIVE_RUSH,dragon,Glaive Rush,Glaive Rush,Glaive Rush,english
 GRASS_KNOT,grass,풀묶기,Grass Knot,くさむすび,game
 GULP_MISSILE_ARROKUDA,water,Gulp Missile (Arrokuda),Gulp Missile (Arrokuda),Gulp Missile (Arrokuda),english
 GULP_MISSILE_PIKACHU,water,Gulp Missile (Pikachu),Gulp Missile (Pikachu),Gulp Missile (Pikachu),english
@@ -177,7 +177,7 @@ INFESTATION,bug,엉겨붙기,Infestation,まとわりつく,game
 IRON_HEAD,steel,아이언헤드,Iron Head,アイアンヘッド,game
 IRON_TAIL,steel,아이언테일,Iron Tail,アイアンテール,game
 KARATE_CHOP,fighting,태권당수,Karate Chop,からてチョップ,game
-KOWTOW_CLEAVE,dark,도각참,Kowtow Cleave,ドゲザン,pokeapi
+KOWTOW_CLEAVE,dark,Kowtow Cleave,Kowtow Cleave,Kowtow Cleave,english
 LAST_RESORT,normal,비장의무기,Last Resort,とっておき,game
 LEAF_BLADE,grass,리프블레이드,Leaf Blade,リーフブレード,game
 LEAF_STORM,grass,리프스톰,Leaf Storm,リーフストーム,game
@@ -200,7 +200,7 @@ METAL_CLAW,steel,메탈클로,Metal Claw,メタルクロー,game
 METAL_SOUND,steel,금속음,Metal Sound,きんぞくおん,game
 METEOR_BEAM,rock,메테오빔,Meteor Beam,メテオビーム,game
 METEOR_MASH,steel,코멧펀치,Meteor Mash,コメットパンチ,game
-MIND_BLOWN,fire,깜짝헤드,Mind Blown,ビックリヘッド,pokeapi
+MIND_BLOWN,fire,Mind Blown,Mind Blown,Mind Blown,english
 MIRROR_COAT,psychic,미러코트,Mirror Coat,ミラーコート,game
 MIRROR_SHOT,steel,미러샷,Mirror Shot,ミラーショット,game
 MIST_BALL,psychic,미스트볼,Mist Ball,ミストボール,game
@@ -211,7 +211,7 @@ MUD_BOMB,ground,진흙폭탄,Mud Bomb,どろばくだん,game
 MUD_SHOT,ground,머드샷,Mud Shot,マッドショット,game
 MUD_SLAP,ground,진흙뿌리기,Mud Slap,どろかけ,game
 MUDDY_WATER,water,탁류,Muddy Water,だくりゅう,game
-MULTI_ATTACK,normal,멀티어택,Multi-Attack,マルチアタック,pokeapi
+MULTI_ATTACK,normal,Multi-Attack,Multi-Attack,Multi-Attack,english
 MYSTICAL_FIRE,fire,매지컬플레임,Mystical Fire,マジカルフレイム,game
 MYSTICAL_FIRE_PLUS,fire,매지컬플레임+,Mystical Fire+,マジカルフレイム+,game
 NATURES_MADNESS,fairy,자연의분노,Nature's Madness,しぜんのいかり,game
@@ -231,7 +231,7 @@ PARABOLIC_CHARGE,electric,파라볼라차지,Parabolic Charge,パラボラチャ
 PAYBACK,dark,보복,Payback,しっぺがえし,game
 PECK,flying,쪼기,Peck,つつく,game
 PETAL_BLIZZARD,grass,꽃보라,Petal Blizzard,はなふぶき,game
-PLASMA_FISTS,electric,플라스마피스트,Plasma Fists,プラズマフィスト,pokeapi
+PLASMA_FISTS,electric,Plasma Fists,Plasma Fists,Plasma Fists,english
 PLAY_ROUGH,fairy,치근거리기,Play Rough,じゃれつく,game
 POISON_FANG,poison,맹독엄니,Poison Fang,どくどくのキバ,game
 POISON_JAB,poison,독찌르기,Poison Jab,どくづき,game
@@ -253,7 +253,7 @@ PSYCHO_CUT,psychic,사이코커터,Psycho Cut,サイコカッター,game
 PSYSHOCK,psychic,사이코쇼크,Psyshock,サイコショック,game
 PSYSTRIKE,psychic,사이코브레이크,Psystrike,サイコブレイク,game
 PSYWAVE,psychic,사이코웨이브,Psywave,サイコウェーブ,game
-PYRO_BALL,fire,화염볼,Pyro Ball,かえんボール,pokeapi
+PYRO_BALL,fire,Pyro Ball,Pyro Ball,Pyro Ball,english
 QUICK_ATTACK,normal,전광석화,Quick Attack,でんこうせっか,game
 RAGE_FIST,ghost,분노의주먹,Rage Fist,ふんどのこぶし,game
 RAZOR_LEAF,grass,잎날가르기,Razor Leaf,はっぱカッター,game
@@ -276,7 +276,7 @@ SANDSEAR_STORM,ground,열사의폭풍,Sandsear Storm,ねっさのあらし,game
 SCALD,water,열탕,Scald,ねっとう,game
 SCORCHING_SANDS,ground,열사의대지,Scorching Sands,ねっさのだいち,game
 SCRATCH,normal,할퀴기,Scratch,ひっかく,game
-SECRET_SWORD,fighting,신비의칼,Secret Sword,しんぴのつるぎ,pokeapi
+SECRET_SWORD,fighting,Secret Sword,Secret Sword,Secret Sword,english
 SEED_BOMB,grass,씨폭탄,Seed Bomb,タネばくだん,game
 SEED_BOMB_PLUS,grass,씨폭탄+,Seed Bomb+,タネばくだん+,game
 SEED_FLARE,grass,시드플레어,Seed Flare,シードフレア,game
@@ -295,15 +295,15 @@ SLUDGE_BOMB,poison,오물폭탄,Sludge Bomb,ヘドロばくだん,game
 SLUDGE_WAVE,poison,오물웨이브,Sludge Wave,ヘドロウェーブ,game
 SMACK_DOWN,rock,떨어뜨리기,Smack Down,うちおとす,game
 SNARL,dark,바크아웃,Snarl,バークアウト,game
-SNIPE_SHOT,water,노려맞히기,Snipe Shot,ねらいうち,pokeapi
-SOAK,water,물붓기,Soak,みずびたし,pokeapi
+SNIPE_SHOT,water,Snipe Shot,Snipe Shot,Snipe Shot,english
+SOAK,water,Soak,Soak,Soak,english
 SOLAR_BEAM,grass,솔라빔,Solar Beam,ソーラービーム,game
 SPACIAL_REND,dragon,공간절단,Spacial Rend,あくうせつだん,game
 SPARK,electric,스파크,Spark,スパーク,game
 SPARKLING_ARIA,water,물거품아리아,Sparkling Aria,うたかたのアリア,game
 SPIRIT_SHACKLE,ghost,그림자꿰매기,Spirit Shackle,かげぬい,game
 SPLASH,water,튀어오르기,Splash,はねる,game
-SPRINGTIDE_STORM,fairy,봄의폭풍,Springtide Storm (Speculative),はるのあらし,pokeapi
+SPRINGTIDE_STORM,fairy,Springtide Storm (Speculative),Springtide Storm (Speculative),Springtide Storm (Speculative),english
 STEEL_WING,steel,강철날개,Steel Wing,はがねのつばさ,game
 STOMP,normal,짓밟기,Stomp,ふみつけ,game
 STONE_EDGE,rock,스톤에지,Stone Edge,ストーンエッジ,game
